@@ -1,5 +1,4 @@
 <h1 align="center">Hi, I'm Ross 👋</h1>
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa29nbXRlZ3ZnenczOHpxNGZlaWFqY2N6dzduMGhjY3hvZzVidTNpeCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cuZIeohJs3ZLRHWItB/giphy.gif" width="1000" alt="description">
 <p align="center">
   <strong>Data Analyst</strong> · Solving data complexities · Visualizing data · Building solutions for data problems
 </p>
@@ -60,3 +59,4 @@ Always happy to chat about data, dashboards, or your favourite ski spots. Reach 
 <p align="center">
   <sub>⭐ Thanks for stopping by!</sub>
 </p>
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa29nbXRlZ3ZnenczOHpxNGZlaWFqY2N6dzduMGhjY3hvZzVidTNpeCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cuZIeohJs3ZLRHWItB/giphy.gif" width="1000" alt="description">
