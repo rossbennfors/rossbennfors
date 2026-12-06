@@ -12,16 +12,16 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
 <table>
   <tr>
     <td valign="top" width="55%">
       <ul>
-        <li>📊 I'm a data analyst who loves creating solutions for data problems, visualizing data and untangling data complexities</li>
-        <li>🌱 Currently expanding my skills at <strong>The Data School</strong></li>
-        <li>⚙️ My favourite software is <strong>Alteryx</strong></li>
-        <li>🎿 Outside of data, I'm a keen <strong>skier</strong>, <strong>photographer</strong>, and I enjoy <strong>hiking</strong> and <strong>golf</strong></li>
+        <li>I'm a data analyst who loves creating solutions for data problems, visualizing data and untangling data complexities</li>
+        <li>Currently expanding my skills at <strong>The Data School</strong></li>
+        <li>My favourite software is <strong>Alteryx</strong></li>
+        <li>Outside of data, I'm a keen <strong>skier</strong>, <strong>photographer</strong>, and I enjoy <strong>hiking</strong> and <strong>golf</strong></li>
       </ul>
     </td>
     <td valign="top" align="center" width="45%">
@@ -32,15 +32,15 @@
 
 ---
 
-## 💼 Experience
+## Experience
 
 **Data Analyst** · The Data School  
-*MONTH YEAR — Present*  
-Building dashboards and data workflows with Alteryx, Tableau and Power BI. Add a line on the kind of client problems you solve or what you're most proud of so far.
+*September 2026 — Present*  
+Building automated data workflows and interactive dashboards using Alteryx, Tableau, and Power BI, while working closely with stakeholders to turn complex data into actionable business decisions.
 
 **BSc Computer Science (2:1)** · University of Exeter  
-*YEAR — YEAR*  
-Add a line on what you focused on, such as key modules, programming languages, or your final-year project.
+*2022 — 2025*  
+Built a strong foundation across multiple programming languages and software development practices, specializing in Python and data-driven projects. For my final-year dissertation, I analyzed pedestrian safety in Exeter by combining spatial and crime datasets.
 
 ---
 
