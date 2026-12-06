@@ -7,17 +7,40 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ross-bennfors-956a301b9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://public.tableau.com/app/profile/ross.bennfors/vizzes"><img src="https://img.shields.io/badge/Tableau%20Public-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Public"></a>
-  <a href="rossbennfors@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:rossbennfors@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 📊 I'm a data analyst who loves creating solutions for data problems, visualizing data and untangling data complexities
-- 🌱 Currently expanding my skills at **The Data School**
-- ⚙️ My favourite software is **Alteryx**
-- 🎿 Outside of data, I'm a keen **skier**, **photographer**, and I enjoy **hiking** and **golf**
+<table>
+  <tr>
+    <td valign="top" width="55%">
+      <ul>
+        <li>📊 I'm a data analyst who loves creating solutions for data problems, visualizing data and untangling data complexities</li>
+        <li>🌱 Currently expanding my skills at <strong>The Data School</strong></li>
+        <li>⚙️ My favourite software is <strong>Alteryx</strong></li>
+        <li>🎿 Outside of data, I'm a keen <strong>skier</strong>, <strong>photographer</strong>, and I enjoy <strong>hiking</strong> and <strong>golf</strong></li>
+      </ul>
+    </td>
+    <td valign="top" align="center" width="45%">
+      <img src="https://github-readme-stats.vercel.app/api?username=rossbennfors&show_icons=true&hide_border=true&theme=default" alt="Ross's GitHub Stats">
+    </td>
+  </tr>
+</table>
+
+---
+
+## 💼 Experience
+
+**Data Analyst** · The Data School  
+*MONTH YEAR — Present*  
+Building dashboards and data workflows with Alteryx, Tableau and Power BI. Add a line on the kind of client problems you solve or what you're most proud of so far.
+
+**BSc Computer Science (2:1)** · University of Exeter  
+*YEAR — YEAR*  
+Add a line on what you focused on, such as key modules, programming languages, or your final-year project.
 
 ---
 
