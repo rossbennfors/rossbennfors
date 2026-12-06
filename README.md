@@ -44,22 +44,17 @@ Built a strong foundation across multiple programming languages and software dev
 
 ---
 
-## 🛠️ Skills & Tools
-
-**Languages**
+## Skills & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-
-**Analytics & Visualization Platforms**
-
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Alteryx](https://img.shields.io/badge/Alteryx-0079C1?style=flat-square&logo=alteryx&logoColor=white)
-
+![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
 | Project | Description | Tools |
 | --- | --- | --- |
@@ -69,7 +64,7 @@ Built a strong foundation across multiple programming languages and software dev
 
 ---
 
-## 🏔️ Outside of Data
+## Outside of Data
 
 ⛷️ Skiing · 📷 Photography · 🥾 Hiking · ⛳ Golf
 
