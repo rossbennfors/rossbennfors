@@ -15,19 +15,12 @@
 ## About Me
 
 <table>
-  <tr>
-    <td valign="top" width="55%">
-      <ul>
-        <li>I'm a data analyst who loves creating solutions for data problems, visualizing data and untangling data complexities</li>
-        <li>Currently expanding my skills at <strong>The Data School</strong></li>
-        <li>My favourite software is <strong>Alteryx</strong></li>
-        <li>Outside of data, I'm a keen <strong>skier</strong>, <strong>photographer</strong>, and I enjoy <strong>hiking</strong> and <strong>golf</strong></li>
-      </ul>
-    </td>
-    <td valign="top" align="center" width="45%">
-      <img src="https://github-readme-stats.vercel.app/api?username=rossbennfors&show_icons=true&hide_border=true&theme=default" alt="Ross's GitHub Stats">
-    </td>
-  </tr>
+  <ul>
+    <li>I'm a data analyst who loves creating solutions for data problems, visualizing data and untangling data complexities</li>
+    <li>Currently expanding my skills at <strong>The Data School</strong></li>
+    <li>My favourite software is <strong>Alteryx</strong></li>
+    <li>Outside of data, I'm a keen <strong>skier</strong>, <strong>photographer</strong>, and I enjoy <strong>hiking</strong> and <strong>golf</strong></li>
+  </ul>
 </table>
 
 ---
